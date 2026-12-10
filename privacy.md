@@ -4,7 +4,7 @@ title: Iva — Privacy Policy
 
 # Privacy Policy
 
-_Last updated: November 27, 2026_
+_Last updated: December 10, 2026_
 
 This policy describes how the Iva app ("Iva", "the app", "we") for iPhone and iPad handles your information.
 
@@ -17,6 +17,7 @@ Iva does not collect, store, sell or share any of your personal data. Everything
 - **Your tables and rows**, including the text you speak or type, your original words, and any photos you attach (for example, of business cards), are stored only in the app's storage on your device.
 - **Your preferences** (such as "Save without asking" and the event you are at) are stored on your device.
 - **Reading cards and photos, sorting notes and filling columns** all happen on your device.
+- **Answering questions about your rows and writing event recaps** happen on your device, using Apple's on-device model where it is available.
 
 We have no way to see, access or recover this data. Your content is never shown to other users: Iva has no social features and no public content.
 
@@ -28,6 +29,12 @@ You can delete any row or table inside the app at any time. If you delete the ap
 
 Iva turns your speech into text with Apple's speech recognition, on your device wherever Apple supports it for your language. Otherwise Apple may process the audio under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/); we never receive it.
 
+## Siri, Spotlight and widgets
+
+- **Siri.** When you say "Tell Iva" or "Ask Iva", Siri passes your words to Iva on your device, and Iva saves the row or answers from your rows. Siri's handling of your request is covered by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+- **Spotlight search.** So you can find your rows from the Home Screen, Iva adds each row's name, details and card photo to Spotlight's index on your device. Nothing is sent to us. Anyone using your device while it is unlocked can see these results, so you can turn this off in Iva's Settings, which removes your rows from search.
+- **Widgets and controls** only open Iva. They show none of your data.
+
 ## Permissions
 
 Iva asks for these permissions, and uses them only for the purpose shown:
@@ -37,6 +44,8 @@ Iva asks for these permissions, and uses them only for the purpose shown:
 | Microphone | To hear what you say so it can become a row |
 | Speech Recognition | To turn what you say into text |
 | Camera | To scan business cards and other things you want to remember |
+| Notifications | To remind you on the day of a follow-up or due date in your rows. These are scheduled on your device. |
+| Reminders | Only when you tap Add to Reminders, to add that row to your Reminders list. Iva does not read your other reminders. |
 
 You can change these at any time in the Settings app on your device.
 
