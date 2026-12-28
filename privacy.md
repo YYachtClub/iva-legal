@@ -4,7 +4,7 @@ title: Iva — Privacy Policy
 
 # Privacy Policy
 
-_Last updated: December 10, 2026_
+_Last updated: December 23, 2026_
 
 This policy describes how the Iva app ("Iva", "the app", "we") for iPhone and iPad handles your information.
 
@@ -45,13 +45,16 @@ Iva asks for these permissions, and uses them only for the purpose shown:
 | Speech Recognition | To turn what you say into text |
 | Camera | To scan business cards and other things you want to remember |
 | Notifications | To remind you on the day of a follow-up or due date in your rows. These are scheduled on your device. |
-| Reminders | Only when you tap Add to Reminders, to add that row to your Reminders list. Iva does not read your other reminders. |
+| Reminders | When you tap Add to Reminders, to add that row to your Reminders list. When you choose Import from Reminders, to read your lists and copy the reminders you pick into Iva. Iva does not read your reminders at any other time. |
+| Calendar | When you save a note that plans an event, to add that event to your calendar. Iva then looks up only the events it added, to show their current time. |
 
 You can change these at any time in the Settings app on your device.
 
 ## Sharing and export
 
 Iva only sends data off your device when you choose to: for example, when you export a table as CSV, create a backup file, or share a row as a contact card. Where that data goes is up to you and the app or service you pick.
+
+A reminder or calendar event you add from Iva is stored in Apple's Reminders or Calendar. If you sync those with an account such as iCloud or Google, it syncs there too, including any name in its title. A calendar event holds only its name, time and a link back to Iva. A reminder also holds some of the row's details.
 
 ## Children
 
